@@ -1,0 +1,6 @@
+{
+    "row_strategies": ["Heads", "Tails"],
+    "col_strategies": ["Heads", "Tails"],
+    "row_payoffs": [[1, -1], [-1, 1]],
+    "col_payoffs": [[-1, 1], [1, -1]]
+}

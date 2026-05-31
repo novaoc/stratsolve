@@ -1,0 +1,6 @@
+{
+    "row_strategies": ["Cooperate", "Defect"],
+    "col_strategies": ["Cooperate", "Defect"],
+    "row_payoffs": [[3, 0], [5, 1]],
+    "col_payoffs": [[3, 5], [0, 1]]
+}
